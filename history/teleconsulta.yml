@@ -1,7 +1,7 @@
 url: $SECRET_TELEMEDICINE_ENDPOINT
 status: down
 code: 401
-responseTime: 43
-lastUpdated: 2026-12-10T10:57:50.539Z
+responseTime: 171
+lastUpdated: 2026-12-11T11:51:39.259Z
 startTime: 2022-06-07T20:53:27.000Z
 generator: Upptime <https://github.com/upptime/upptime>
