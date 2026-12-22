@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 177,
-    "timeDay": 228,
-    "timeWeek": 155,
-    "timeMonth": 144,
+    "timeDay": 236,
+    "timeWeek": 178,
+    "timeMonth": 146,
     "timeYear": 177,
     "dailyMinutesDown": {
       "2026-01-08": 46,
@@ -33,9 +33,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 182,
-    "timeDay": 237,
-    "timeWeek": 141,
-    "timeMonth": 140,
+    "timeDay": 245,
+    "timeWeek": 169,
+    "timeMonth": 142,
     "timeYear": 183,
     "dailyMinutesDown": {}
   },
@@ -51,9 +51,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 179,
-    "timeDay": 235,
-    "timeWeek": 153,
-    "timeMonth": 138,
+    "timeDay": 239,
+    "timeWeek": 178,
+    "timeMonth": 140,
     "timeYear": 166,
     "dailyMinutesDown": {
       "2026-01-08": 46
@@ -70,10 +70,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 165,
-    "timeDay": 221,
-    "timeWeek": 155,
-    "timeMonth": 139,
+    "time": 166,
+    "timeDay": 237,
+    "timeWeek": 179,
+    "timeMonth": 141,
     "timeYear": 168,
     "dailyMinutesDown": {
       "2026-01-08": 46
@@ -91,9 +91,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 160,
-    "timeDay": 231,
-    "timeWeek": 160,
-    "timeMonth": 134,
+    "timeDay": 207,
+    "timeWeek": 179,
+    "timeMonth": 136,
     "timeYear": 159,
     "dailyMinutesDown": {
       "2026-01-08": 46,
@@ -111,10 +111,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 160,
-    "timeDay": 186,
-    "timeWeek": 139,
-    "timeMonth": 130,
+    "time": 161,
+    "timeDay": 192,
+    "timeWeek": 158,
+    "timeMonth": 131,
     "timeYear": 159,
     "dailyMinutesDown": {
       "2026-01-08": 46
@@ -132,9 +132,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 153,
-    "timeDay": 207,
-    "timeWeek": 150,
-    "timeMonth": 131,
+    "timeDay": 208,
+    "timeWeek": 172,
+    "timeMonth": 133,
     "timeYear": 154,
     "dailyMinutesDown": {
       "2026-01-08": 46
@@ -151,10 +151,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 152,
-    "timeDay": 203,
-    "timeWeek": 147,
-    "timeMonth": 130,
+    "time": 153,
+    "timeDay": 231,
+    "timeWeek": 170,
+    "timeMonth": 133,
     "timeYear": 151,
     "dailyMinutesDown": {}
   },
@@ -170,10 +170,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 149,
-    "timeDay": 225,
-    "timeWeek": 141,
-    "timeMonth": 123,
-    "timeYear": 151,
+    "timeDay": 201,
+    "timeWeek": 159,
+    "timeMonth": 125,
+    "timeYear": 150,
     "dailyMinutesDown": {}
   },
   {
@@ -188,9 +188,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 145,
-    "timeDay": 197,
-    "timeWeek": 136,
-    "timeMonth": 121,
+    "timeDay": 213,
+    "timeWeek": 156,
+    "timeMonth": 123,
     "timeYear": 146,
     "dailyMinutesDown": {
       "2026-01-08": 46
@@ -202,16 +202,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "teleconsulta",
     "status": "down",
-    "uptime": "66.95%",
+    "uptime": "66.97%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "75.17%",
+    "uptimeYear": "75.46%",
     "time": 329,
-    "timeDay": 192,
-    "timeWeek": 119,
-    "timeMonth": 130,
-    "timeYear": 312,
+    "timeDay": 198,
+    "timeWeek": 141,
+    "timeMonth": 132,
+    "timeYear": 311,
     "dailyMinutesDown": {
       "2026-03-21": 1143,
       "2026-03-20": 1440,
@@ -301,8 +301,7 @@
       "2025-12-26": 1440,
       "2025-12-25": 1440,
       "2025-12-24": 1440,
-      "2025-12-23": 1440,
-      "2025-12-22": 1440
+      "2025-12-23": 1440
     }
   }
 ]
