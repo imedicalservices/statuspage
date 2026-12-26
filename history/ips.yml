@@ -1,7 +1,7 @@
 url: https://ips.imedicalcloud.net/$SECRET_ENDPOINT_IMEDICAL
 status: up
 code: 200
-responseTime: 32
-lastUpdated: 2026-12-25T02:50:45.306Z
+responseTime: 157
+lastUpdated: 2026-12-26T02:41:33.919Z
 startTime: 2022-06-07T20:53:23.000Z
 generator: Upptime <https://github.com/upptime/upptime>
